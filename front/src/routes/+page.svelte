@@ -5,6 +5,7 @@
   import SelectModal from "$lib/components/Modal/SelectModal.svelte";
   import type { OptionType } from "$lib/interfaces/InputType";
   import type { PageProps } from "./$types";
+  import Info from "@lucide/svelte/icons/info";
 
   const { data }: PageProps = $props();
   
@@ -90,8 +91,12 @@
 </script>
 
 <div class="flex flex-col mx-4 my-8">
-  <div class="flex justify-center mt-[15vh]">
+  <div class="flex justify-center mt-[15vh] flex-col">
     <h1 class="h1 text-center">Le Grimoire Infini</h1>
+  </div>
+  <div class="flex gap-2 justify-center mt-4">
+    <Info/>
+    <p>Avant de commencer à jouer, penser à vous connecter</p>
   </div>
   <div class="flex flex-col gap-[9.5vh] mt-[19vh] items-center">
     <ButtonFilled
